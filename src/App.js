@@ -71,7 +71,7 @@ const App = () => {
 
     if (userConfirmed) {
       setTasks((prev) => {
-        const data = prev.filter((task) => task.status == "active");
+        const data = prev.filter((task) => task.status === "active");
         localStorage.setItem("tasks", JSON.stringify(data));
         return data;
       });
